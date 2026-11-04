@@ -7,7 +7,7 @@
 **Software Architecture · AI Engineering · Full-Stack & Cross-Platform Development**
 
 Civil & Structural Engineering background | University of Tehran  
-Software Developer & AI Engineer at [SmartBeton](https://github.com/smartbeton)
+Software Developer & AI Engineer at [SmartBeton](https://github.com/smartbeton) · [Website](https://smartbeton.ir)
 
 [![GitHub](https://img.shields.io/badge/GitHub-RuzbehSF-181717?style=flat-square&logo=github)](https://github.com/RuzbehSF)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:roozbehsafi@ut.ac.ir)
@@ -22,7 +22,7 @@ I'm **Ruzbeh Safi**, a software developer and AI engineer with an academic backg
 
 I've been programming for **about four years**, building software across web, desktop, mobile, and backend environments. My main interests are **software architecture** and **AI engineering**: designing systems that are useful, maintainable, and thoughtfully built.
 
-I currently work at **[SmartBeton](https://github.com/smartbeton)** as a **Software Developer & AI Engineer**. My engineering background shapes the way I approach software—through structured problem-solving, careful modeling, and attention to how systems behave in the real world.
+I currently work at **[SmartBeton](https://github.com/smartbeton)** ([smartbeton.ir](https://smartbeton.ir)) as a **Software Developer & AI Engineer**. My engineering background shapes the way I approach software—through structured problem-solving, careful modeling, and attention to how systems behave in the real world.
 
 ## What I build
 
@@ -41,7 +41,7 @@ I take pride in **all of these projects**—each has been an opportunity to lear
 
 ## Technical stack
 
-**Languages**
+**Languages & web technologies**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -50,8 +50,10 @@ I take pride in **all of these projects**—each has been an opportunity to lear
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-My most frequently used language in the repositories I've worked on is **TypeScript**. I've also built components and services using **Go, Python, Rust, and Kotlin**.
+**TypeScript / JavaScript** are the primary languages across the projects I've worked on. Other languages and technologies evidenced in my projects include **Go, Python, Rust, Kotlin, SQL, HTML, and CSS**. Frameworks, markup, and styling tools are listed separately from programming languages where relevant.
 
 **Frameworks & tools**
 
@@ -78,7 +80,7 @@ My most frequently used language in the repositories I've worked on is **TypeScr
 
 - 🎓 **M.Sc., Civil Engineering — Structural Engineering** · University of Tehran
 - 🎓 **B.Sc., Civil Engineering** · University of Tehran
-- 💼 **Software Developer & AI Engineer** · [SmartBeton](https://github.com/smartbeton)
+- 💼 **Software Developer & AI Engineer** · [SmartBeton on GitHub](https://github.com/smartbeton) · [smartbeton.ir](https://smartbeton.ir)
 
 The combination of structural engineering and software development gives me an especially strong interest in technical, calculation-intensive, and real-world problem-solving tools.
 
