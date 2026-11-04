@@ -1,40 +1,47 @@
-# Hi, I'm Ruzbeh 👋
+<div align="center">
 
-**Software Developer | Full-Stack Engineering · Cross-Platform Apps · Automation & Data Systems**
+# Ruzbeh Safi
 
-I enjoy turning complex ideas into practical software. My work spans full-stack web platforms, native desktop tools, Android applications, backend services, and automation systems — often with a focus on making complicated workflows feel simple.
+### Software Developer & AI Engineer
 
-I care about **clean architecture, thoughtful interfaces, local-first experiences, reliable data handling, and maintainable code**.
+**Software Architecture · AI Engineering · Full-Stack & Cross-Platform Development**
+
+Civil & Structural Engineering background | University of Tehran  
+Software Developer & AI Engineer at [SmartBeton](https://github.com/smartbeton)
+
+[![GitHub](https://img.shields.io/badge/GitHub-RuzbehSF-181717?style=flat-square&logo=github)](https://github.com/RuzbehSF)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:roozbehsafi@ut.ac.ir)
+
+</div>
 
 ---
 
-## 👨‍💻 What I work on
+## About me
 
-My projects cover different parts of software engineering, from product interfaces to low-level integrations:
+I'm **Ruzbeh Safi**, a software developer and AI engineer with an academic background in **civil and structural engineering**. I hold both a bachelor's degree in Civil Engineering and a master's degree in Civil Engineering (Structural Engineering) from the **University of Tehran**.
 
-| Area | Experience |
-| --- | --- |
-| **Full-stack web platforms** | Building modern interfaces and backend APIs, including authentication, data models, business logic, dashboards, and structured workflows. |
-| **Data collection & processing** | Developing Go-based crawling and data-enrichment services, browser automation, API integrations, background jobs, and searchable management interfaces. |
-| **Android applications** | Working on offline-first mobile experiences, local data storage, background services, device integrations, and polished mobile interfaces. |
-| **Desktop & developer tools** | Creating desktop productivity software and terminal-oriented tools with native system integration and customizable interfaces. |
-| **Engineering & calculation software** | Implementing rule-driven computation, structured validation, traceable calculations, and report-oriented workflows. |
-| **Bots & intelligent automation** | Building Python-based messaging bots, HTTP integrations, and AI-assisted utility workflows. |
+I've been programming for **about four years**, building software across web, desktop, mobile, and backend environments. My main interests are **software architecture** and **AI engineering**: designing systems that are useful, maintainable, and thoughtfully built.
 
-Most of my development work is maintained in **private repositories**. This profile is a public overview of the technologies and engineering areas I work with, rather than a publication of private source code or project internals.
+I currently work at **[SmartBeton](https://github.com/smartbeton)** as a **Software Developer & AI Engineer**. My engineering background shapes the way I approach software—through structured problem-solving, careful modeling, and attention to how systems behave in the real world.
 
-## 🏢 Organization & collaboration
+## What I build
 
-In addition to my personal projects, I've worked on software projects associated with **[SmartBeton](https://github.com/smartbeton)**.
+I enjoy working on the full lifecycle of software, from architecture and core logic to interfaces and integration. My projects have involved:
 
-I value collaborative development and working across product requirements, application interfaces, backend services, and engineering-focused workflows. Some of this work is hosted in private organization repositories, so I keep proprietary implementations and internal project details out of this public profile.
+| Area | What I've worked on |
+| :-- | :-- |
+| **Software architecture & full-stack platforms** | Modular applications, APIs, authentication, backend services, dashboards, and end-to-end workflows |
+| **AI & automation** | AI API integrations, assistant features, messaging bots, and automated processes |
+| **Data systems** | Go-based web crawling, browser automation, data enrichment, background jobs, and search/filter interfaces |
+| **Mobile applications** | Android experiences, offline-first storage, native integrations, and background functionality |
+| **Desktop & developer tools** | Terminal-oriented applications, productivity tools, and desktop/native system integrations |
+| **Engineering software** | Calculation engines, rule-based validation, traceable results, and technical reporting |
 
-## 🧠 Languages & technologies
+I take pride in **all of these projects**—each has been an opportunity to learn, solve a different problem, and improve how I design software.
 
-### Languages
+## Technical stack
 
-**Primary focus:** TypeScript / JavaScript  
-**Also used in projects:** Go, Python, Rust, Kotlin, and SQL
+**Languages**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -42,45 +49,53 @@ I value collaborative development and working across product requirements, appli
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-### Tools & frameworks
+My most frequently used language in the repositories I've worked on is **TypeScript**. I've also built components and services using **Go, Python, Rust, and Kotlin**.
 
-| Focus | Technologies I've worked with |
-| --- | --- |
-| **Frontend** | React, Next.js, Svelte, Tailwind CSS, Vite |
-| **Backend & APIs** | Node.js, NestJS, Express, Go (Gin), Python, REST APIs |
-| **Mobile** | React Native, Expo, Android, Kotlin, AndroidX Media3 |
-| **Desktop** | Electron, Tauri, Rust, xterm.js |
-| **Data & storage** | PostgreSQL, SQLite, Prisma |
-| **Automation & integration** | Web crawling, browser automation, Telegram bots, third-party APIs, AI API integration |
-| **Development & testing** | Git, Docker, Vitest, Playwright, TypeScript type checking |
+**Frameworks & tools**
 
-## 🛠️ The kinds of problems I enjoy solving
+| Category | Technologies |
+| :-- | :-- |
+| Frontend | React, Next.js, Svelte, Tailwind CSS, Vite |
+| Backend | Node.js, NestJS, Express, Go (Gin), REST APIs |
+| AI & automation | LLM/API integrations, Python bots, web automation |
+| Mobile | React Native, Expo, Android, Kotlin, AndroidX Media3 |
+| Desktop | Electron, Tauri, xterm.js |
+| Databases | PostgreSQL, SQLite, Prisma |
+| Engineering workflow | Git, Docker, Vitest, Playwright, TypeScript |
 
-- Designing **end-to-end products**, from the user experience to the API and database.
-- Structuring **complex business rules and calculations** into testable, reusable modules.
-- Building **offline-first applications** that respect user data and work with native device capabilities.
-- Connecting services through **APIs, automation, and data-processing pipelines**.
-- Creating **developer-focused tools** that improve everyday workflows.
-- Refining interfaces so they feel **fast, intentional, and easy to use**.
+## How I think about engineering
 
-## 🔍 How I approach development
+- **Architecture first:** define clear responsibilities and boundaries between components.
+- **Practical AI:** integrate AI where it can genuinely improve a product or workflow.
+- **Reliability:** prioritize testable logic, validation, and predictable behavior.
+- **Good interfaces:** care about the experience of the person using the software.
+- **Privacy & ownership:** make thoughtful choices about local data, security, and what should remain private.
+- **Continuous learning:** explore new technical domains while refining the fundamentals.
 
-I like to work across the stack, but I put particular emphasis on:
+## Education & work
 
-- **Clear boundaries:** separating domain logic, data access, and presentation.
-- **Practical reliability:** validation, tests, and observable behavior where appropriate.
-- **Privacy awareness:** keeping sensitive data and private implementation details out of public surfaces.
-- **Maintainability:** readable code, typed interfaces, useful documentation, and repeatable development workflows.
-- **Product thinking:** treating performance, usability, and implementation quality as parts of the same problem.
+- 🎓 **M.Sc., Civil Engineering — Structural Engineering** · University of Tehran
+- 🎓 **B.Sc., Civil Engineering** · University of Tehran
+- 💼 **Software Developer & AI Engineer** · [SmartBeton](https://github.com/smartbeton)
 
-## 📈 GitHub activity
+The combination of structural engineering and software development gives me an especially strong interest in technical, calculation-intensive, and real-world problem-solving tools.
 
-I build and iterate regularly, including on private projects. GitHub's **contribution calendar**, visible below this README on my [profile](https://github.com/RuzbehSF), provides a public view of eligible activity without exposing private repository names or code — when private contribution visibility is enabled in GitHub settings.
+## GitHub activity
 
-## 🤝 Connect
+Much of my development work happens in **private repositories**, including personal and collaborative projects. I keep source code and proprietary project details private while sharing a general overview of the technologies and problems I work with.
 
-Interested in engineering, developer tooling, cross-platform software, or building useful products? Feel free to connect with me here on [GitHub](https://github.com/RuzbehSF).
+My GitHub contribution calendar below reflects eligible public activity and, **if private contribution visibility is enabled**, anonymized contributions from private repositories.
 
-<sub>Public profile summary only. Private repositories and proprietary project details remain private.</sub>
+## Get in touch
+
+- **University email:** [roozbehsafi@ut.ac.ir](mailto:roozbehsafi@ut.ac.ir)
+- **Personal email:** [ruzbeh.safii@gmail.com](mailto:ruzbeh.safii@gmail.com)
+- **GitHub:** [github.com/RuzbehSF](https://github.com/RuzbehSF)
+
+---
+
+<div align="center">
+<sub>Building thoughtfully, learning continuously, and keeping private work private.</sub>
+</div>
