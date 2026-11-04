@@ -23,6 +23,12 @@ My projects cover different parts of software engineering, from product interfac
 
 Most of my development work is maintained in **private repositories**. This profile is a public overview of the technologies and engineering areas I work with, rather than a publication of private source code or project internals.
 
+## 🏢 Organization & collaboration
+
+In addition to my personal projects, I've worked on software projects associated with **[SmartBeton](https://github.com/smartbeton)**.
+
+I value collaborative development and working across product requirements, application interfaces, backend services, and engineering-focused workflows. Some of this work is hosted in private organization repositories, so I keep proprietary implementations and internal project details out of this public profile.
+
 ## 🧠 Languages & technologies
 
 ### Languages
