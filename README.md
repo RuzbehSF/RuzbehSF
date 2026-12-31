@@ -20,7 +20,7 @@ Software Developer & AI Engineer at [SmartBeton](https://smartbeton.ir)
 
 I'm **Ruzbeh Safi**, a software developer and AI engineer with an academic background in **civil and structural engineering**. I hold both a bachelor's degree in Civil Engineering and a master's degree in Structural Engineering from the **University of Tehran**.
 
-I've been programming for about four years, building software across web, backend, desktop, and mobile environments. I enjoy working across the full software lifecycle—from understanding a problem and designing its architecture to implementing core logic, building interfaces, and integrating systems.
+I've been programming for about four years, building software across web, backend, desktop, and mobile environments. I enjoy working across the full software lifecycle: from understanding a problem and designing its architecture to implementing core logic, building interfaces, and integrating systems.
 
 My main interests are **software architecture**, **AI engineering**, and building practical products that are reliable, maintainable, and thoughtfully designed. My engineering background shapes how I approach software: through structured problem-solving, careful modeling, and attention to how systems behave in real-world conditions.
 
@@ -40,7 +40,7 @@ My work spans several areas of software engineering:
 | **Engineering & calculation software** | Domain-specific calculation engines, standards-based validation, traceable results, and technical reporting |
 | **Frontend & interaction engineering** | Responsive interfaces, reusable design systems, accessible interactions, motion, and RTL experiences |
 
-I value understanding the problem behind a feature—not just making the interface or implementation work, but making sure the underlying system is coherent and dependable.
+I value understanding the problem behind a feature: not just making the interface or implementation work, but making sure the underlying system is coherent and dependable.
 
 ## Technical stack
 
@@ -75,7 +75,7 @@ These technologies reflect tools I have used across different areas of developme
 
 ## Education & work
 
-- 🎓 **M.Sc., Civil Engineering — Structural Engineering** · University of Tehran
+- 🎓 **M.Sc., Civil Engineering, Structural Engineering** · University of Tehran
 - 🎓 **B.Sc., Civil Engineering** · University of Tehran
 - 💼 **Software Developer & AI Engineer** · [SmartBeton](https://smartbeton.ir)
 
