@@ -6,7 +6,7 @@
 
 **Software Architecture · AI Engineering · Full-Stack & Cross-Platform Development**
 
-Civil & Structural Engineering background · University of Tehran  
+Civil & Structural Engineering Background · University of Tehran  
 Software Developer & AI Engineer at [SmartBeton](https://smartbeton.ir)
 
 [![GitHub](https://img.shields.io/badge/GitHub-RuzbehSF-181717?style=flat-square&logo=github)](https://github.com/RuzbehSF)
@@ -16,83 +16,139 @@ Software Developer & AI Engineer at [SmartBeton](https://smartbeton.ir)
 
 ---
 
-## About me
+## About Me
 
-I'm **Ruzbeh Safi**, a software developer and AI engineer with an academic background in **civil and structural engineering**. I hold both a bachelor's degree in Civil Engineering and a master's degree in Structural Engineering from the **University of Tehran**.
+I'm **Ruzbeh Safi**, a software developer and AI engineer with an academic background in **civil and structural engineering**. I hold both a Bachelor's degree in Civil Engineering and a Master's degree in Structural Engineering from the **University of Tehran**.
 
-I've been programming for about four years, building software across web, backend, desktop, and mobile environments. I enjoy working across the full software lifecycle: from understanding a problem and designing its architecture to implementing core logic, building interfaces, and integrating systems.
+I develop software across web, backend, desktop, and mobile environments. My work spans the full software development lifecycle, from understanding complex requirements and designing system architecture to implementing core logic, building interfaces, integrating services, and improving software reliability.
 
-My main interests are **software architecture**, **AI engineering**, and building practical products that are reliable, maintainable, and thoughtfully designed. My engineering background shapes how I approach software: through structured problem-solving, careful modeling, and attention to how systems behave in real-world conditions.
+My primary interests are **software architecture**, **AI engineering**, and building practical, well-structured software systems. I enjoy solving engineering problems through software, designing modular applications, and turning complex ideas into useful products.
 
 I currently work at **[SmartBeton](https://smartbeton.ir)** as a **Software Developer & AI Engineer**.
 
-## What I build
+My engineering background has strongly influenced my approach to software development. I value structured problem-solving, mathematical reasoning, accurate modeling, and understanding how systems behave under real-world constraints.
 
-My work spans several areas of software engineering:
+## Areas of Work
 
-| Area | Focus |
-| :-- | :-- |
-| **Software architecture & full-stack platforms** | Modular applications, service boundaries, APIs, authentication, dashboards, and end-to-end workflows |
-| **AI engineering & automation** | LLM API integrations, AI assistants, agent workflows, developer tools, and process automation |
-| **Backend & data systems** | Data processing, web crawling, database-backed applications, background jobs, search, and real-time communication |
-| **Mobile & local-first applications** | Android development, offline-first storage, native integrations, background services, and privacy-conscious data handling |
-| **Desktop & systems software** | Native desktop applications, terminal tools, hardware integrations, operating-system APIs, and performance-sensitive components |
-| **Engineering & calculation software** | Domain-specific calculation engines, standards-based validation, traceable results, and technical reporting |
-| **Frontend & interaction engineering** | Responsive interfaces, reusable design systems, accessible interactions, motion, and RTL experiences |
+My experience and interests span several interconnected areas of software engineering.
 
-I value understanding the problem behind a feature: not just making the interface or implementation work, but making sure the underlying system is coherent and dependable.
+### Software Architecture & Full-Stack Engineering
 
-## Technical stack
+Designing modular applications and maintainable systems with clear architectural boundaries. Working across frontend and backend development, API design, authentication, business logic, service integration, and end-to-end application workflows.
 
-### Languages
+### AI Engineering & Intelligent Automation
 
-**TypeScript · JavaScript · Rust · Go · Python · Kotlin · SQL · HTML · CSS**
+Integrating Large Language Models and AI APIs into practical applications. Building AI-assisted features, intelligent workflows, automation tools, and developer-oriented agent experiences with an emphasis on usefulness, reliability, and user control.
 
-TypeScript and JavaScript are the primary languages across much of my application development. I also work with Rust for native capabilities and performance-sensitive logic, Go for backend services, and Python for scripting and automation.
+### Backend Engineering & Data Systems
 
-### Frameworks & tools
+Developing backend services, database-driven applications, data processing workflows, web crawling systems, search and indexing capabilities, background jobs, and real-time communication.
+
+### Native & Cross-Platform Development
+
+Building desktop and mobile applications with attention to platform-specific capabilities, native integrations, local persistence, background functionality, and consistent user experiences.
+
+### Engineering & Computational Software
+
+Applying software engineering principles to domain-specific and calculation-intensive problems. Designing calculation engines, structured validation systems, standards-based workflows, traceable results, and technical reporting.
+
+### Frontend & Interaction Engineering
+
+Developing responsive and maintainable interfaces with attention to component architecture, interaction design, accessibility, performance, localization, and right-to-left layouts.
+
+## Technical Stack
+
+### Languages & Web Technologies
+
+<div align="center">
+  <img src="https://devicons.io/devicons/icons/typescript.svg" alt="TypeScript" title="TypeScript" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/javascript.svg" alt="JavaScript" title="JavaScript" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/rust.svg" alt="Rust" title="Rust" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/go.svg" alt="Go" title="Go" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/python.svg" alt="Python" title="Python" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/kotlin.svg" alt="Kotlin" title="Kotlin" height="48" width="48" />
+  <img src="https://cdn.jsdelivr.net/npm/lucide-static@1.97.0/icons/database.svg" alt="SQL" title="SQL" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/html5.svg" alt="HTML5" title="HTML5" height="48" width="48" />
+  <img src="https://devicons.io/devicons/icons/css3.svg" alt="CSS3" title="CSS3" height="48" width="48" />
+</div>
+
+<p align="center">
+  <sub>TypeScript · JavaScript · Rust · Go · Python · Kotlin · SQL · HTML · CSS</sub>
+</p>
+
+TypeScript and JavaScript are the primary languages across much of my application development. I also work with Rust for native capabilities and performance-sensitive components, Go for backend development, Python for scripting and automation, and Kotlin for Android-specific functionality.
+
+### Frameworks & Technologies
 
 | Category | Technologies |
 | :-- | :-- |
 | **Frontend** | React, Next.js, Svelte, React Native, Tailwind CSS, Vite |
 | **Backend** | Node.js, NestJS, Fastify, Go (Gin), REST APIs, WebSockets |
-| **AI & automation** | LLM/API integrations, AI assistants, Agent Skills, browser and workflow automation |
-| **Mobile** | Android, Kotlin, Expo, Tauri, AndroidX Media3 |
-| **Desktop** | Electron, Tauri, xterm.js, native system integrations |
-| **Databases & infrastructure** | PostgreSQL, SQLite, Redis, Prisma, GORM, Docker |
-| **Testing & engineering workflow** | Git, GitHub Actions, Vitest, Playwright, Node.js test runner |
+| **AI & Automation** | LLM API Integration, AI Assistants, Agent Skills, Workflow Automation |
+| **Mobile Development** | Android, Kotlin, Expo, AndroidX Media3 |
+| **Desktop Development** | Tauri v2, Electron, xterm.js, Native System Integrations |
+| **Databases** | PostgreSQL, SQLite, Redis |
+| **Data & Infrastructure** | Prisma, GORM, Docker |
+| **Testing & Tooling** | Git, GitHub Actions, Vitest, Playwright, Node.js Test Runner |
 
-These technologies reflect tools I have used across different areas of development; the choice of stack depends on the product, its constraints, and the problem being solved.
+I choose technologies based on the requirements of each system, its architectural constraints, and the problem being solved rather than following a particular stack by default.
 
-## How I think about engineering
+## Engineering Approach
 
-- **Architecture first:** establish clear responsibilities and boundaries before adding complexity.
-- **Correctness matters:** prioritize deterministic logic, validation, traceable calculations, and predictable behavior.
-- **Practical AI:** use AI where it improves a real product or workflow, while keeping outcomes transparent and user-controlled.
-- **Privacy & ownership:** consider local-first design, data protection, and responsible handling of credentials and user information.
-- **Thoughtful interfaces:** care about usability, accessibility, responsive behavior, RTL support, and reduced motion.
-- **Continuous learning:** explore new technical domains while strengthening engineering fundamentals.
+I believe good software engineering is about more than making features work. It is about building systems that remain understandable, reliable, and useful as they evolve.
 
-## Education & work
+- **Architecture & Modularity:** Establish clear responsibilities, separation of concerns, and well-defined boundaries between components.
+- **Correctness & Reliability:** Prioritize predictable behavior, explicit validation, meaningful error handling, and traceable business logic.
+- **Practical AI:** Apply AI where it provides real value to a workflow, while maintaining transparency and user control.
+- **Privacy & Data Ownership:** Consider local-first architecture, offline capabilities, secure data handling, and responsible management of user information.
+- **User-Centered Engineering:** Build interfaces that are accessible, responsive, consistent, and intuitive to use.
+- **Engineering Discipline:** Document decisions, test critical behavior, understand system limitations, and avoid unnecessary complexity.
 
-- 🎓 **M.Sc., Civil Engineering, Structural Engineering** · University of Tehran
-- 🎓 **B.Sc., Civil Engineering** · University of Tehran
-- 💼 **Software Developer & AI Engineer** · [SmartBeton](https://smartbeton.ir)
+## Current Areas of Interest
 
-The combination of structural engineering and software development gives me a particular interest in technical, calculation-intensive, and real-world problem-solving systems.
+I continuously explore new technologies and improve my understanding of software systems, with particular interest in:
 
-## GitHub activity
+- Advanced software architecture and system design.
+- AI-powered applications and agent-based workflows.
+- Rust, systems programming, and native application development.
+- Local-first architecture and privacy-conscious software.
+- Performance, reliability, and data-intensive applications.
+- Computational tools and software for real-world engineering problems.
 
-A significant part of my development work takes place across private and collaborative repositories. My public profile offers a general view of the technologies, engineering areas, and interests I work with, while proprietary source code and project-specific details remain private.
+## Education & Professional Experience
 
-## Get in touch
+### Education
 
-- **University email:** [roozbehsafi@ut.ac.ir](mailto:roozbehsafi@ut.ac.ir)
-- **Personal email:** [ruzbeh.safii@gmail.com](mailto:ruzbeh.safii@gmail.com)
+- 🎓 **M.Sc. in Civil Engineering, Structural Engineering**  
+  University of Tehran
+- 🎓 **B.Sc. in Civil Engineering**  
+  University of Tehran
+
+### Professional Experience
+
+- 💼 **Software Developer & AI Engineer**  
+  [SmartBeton](https://smartbeton.ir)
+
+The combination of civil engineering and software development gives me a particular interest in building systems that connect computational thinking, technical accuracy, and practical problem-solving.
+
+## GitHub & Development
+
+My development work includes both public contributions and private or collaborative software development.
+
+I use GitHub as part of my engineering workflow for source control, collaboration, technical documentation, and continuous improvement. Some of my work remains private due to its collaborative or proprietary nature.
+
+This profile reflects my professional background, technical interests, and general engineering experience without exposing private implementation details.
+
+## Contact
+
+- **University Email:** [roozbehsafi@ut.ac.ir](mailto:roozbehsafi@ut.ac.ir)
+- **Personal Email:** [ruzbeh.safii@gmail.com](mailto:ruzbeh.safii@gmail.com)
 - **GitHub:** [github.com/RuzbehSF](https://github.com/RuzbehSF)
 
 ---
 
 <div align="center">
-<sub>Building thoughtfully, learning continuously, and solving real problems through software.</sub>
+
+Building reliable systems, solving meaningful problems, and continuously growing as an engineer.
+
 </div>
