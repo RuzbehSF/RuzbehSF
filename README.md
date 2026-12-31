@@ -4,10 +4,10 @@
 
 ### Software Developer & AI Engineer
 
-**Software Architecture · AI Engineering · Full-Stack & Cross-Platform Development**
+**Software Architecture · Applied AI · Full-Stack Product Engineering · Native Desktop & Mobile**
 
-Civil & Structural Engineering background | University of Tehran  
-Software Developer & AI Engineer at [SmartBeton](https://github.com/smartbeton) · [Website](https://smartbeton.ir)
+Civil & Structural Engineering · University of Tehran  
+Software Developer & AI Engineer at [SmartBeton](https://smartbeton.ir)
 
 [![GitHub](https://img.shields.io/badge/GitHub-RuzbehSF-181717?style=flat-square&logo=github)](https://github.com/RuzbehSF)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:roozbehsafi@ut.ac.ir)
@@ -16,79 +16,71 @@ Software Developer & AI Engineer at [SmartBeton](https://github.com/smartbeton) 
 
 ---
 
-## About me
+## About
 
-I'm **Ruzbeh Safi**, a software developer and AI engineer with an academic background in **civil and structural engineering**. I hold both a bachelor's degree in Civil Engineering and a master's degree in Civil Engineering (Structural Engineering) from the **University of Tehran**.
+I'm **Ruzbeh Safi**, a software developer and AI engineer with a background in **civil and structural engineering**. I hold both a B.Sc. in Civil Engineering and an M.Sc. in Structural Engineering from the **University of Tehran**.
 
-I've been programming for **about four years**, building software across web, desktop, mobile, and backend environments. My main interests are **software architecture** and **AI engineering**: designing systems that are useful, maintainable, and thoughtfully built.
+I build software across web, backend, desktop, and mobile environments. My work focuses on turning complex requirements into maintainable products: clear system boundaries, reliable domain logic, thoughtful interfaces, and integrations that solve real problems.
 
-I currently work at **[SmartBeton](https://github.com/smartbeton)** ([smartbeton.ir](https://smartbeton.ir)) as a **Software Developer & AI Engineer**. My engineering background shapes the way I approach software—through structured problem-solving, careful modeling, and attention to how systems behave in the real world.
+I’m particularly interested in **software architecture**, **local-first systems**, **native application development**, and **practical AI integration**. My engineering background also gives me a strong interest in calculation-intensive and domain-specific software.
 
-## What I build
+## Selected projects
 
-I enjoy working on the full lifecycle of software, from architecture and core logic to interfaces and integration. My projects have involved:
+A selection of public projects that reflects the kind of systems I enjoy building:
 
-| Area | What I've worked on |
-| :-- | :-- |
-| **Software architecture & full-stack platforms** | Modular applications, APIs, authentication, backend services, dashboards, and end-to-end workflows |
-| **AI & automation** | AI API integrations, assistant features, messaging bots, and automated processes |
-| **Data systems** | Go-based web crawling, browser automation, data enrichment, background jobs, and search/filter interfaces |
-| **Mobile applications** | Android experiences, offline-first storage, native integrations, and background functionality |
-| **Desktop & developer tools** | Terminal-oriented applications, productivity tools, and desktop/native system integrations |
-| **Engineering software** | Calculation engines, rule-based validation, traceable results, and technical reporting |
+| Project | What it does | Engineering |
+| :-- | :-- | :-- |
+| [**PULSE**](https://github.com/RuzbehSF/PULSE) | Windows hardware telemetry monitor and causal bottleneck analyzer, with a separate monitoring daemon and desktop interface. | Rust, Tauri v2, Svelte 5, TypeScript |
+| [**Veyl Terminal**](https://github.com/RuzbehSF/veyl-terminal) | Local-first Windows terminal with real ConPTY sessions, tabs, recursive split panes, SSH, and an optional AI assistant. | Electron, React, TypeScript, xterm.js, node-pty |
+| [**NABAAT**](https://github.com/RuzbehSF/NABAAT) | Offline-first Persian Hafez experience with a searchable Divan, local SQLite data, and native Android integration. | Rust, Tauri v2, React, TypeScript, SQLite FTS5 |
+| [**MOTE**](https://github.com/RuzbehSF/m-o-t-e) | Minimal offline-first Android music player with a local library, native background playback, and Android media integration. | Rust, Tauri v2, Svelte 5, Kotlin, AndroidX Media3 |
+| [**unfluff**](https://github.com/RuzbehSF/unfluff) | Zero-dependency CLI scanner and Agent Skill for finding and removing low-signal, repetitive, or misleading copy in UI codebases. | Node.js, JavaScript, Agent Skills, GitHub Actions |
+| [**KINETIQ**](https://github.com/RuzbehSF/KINETIQ) | Engineering-focused Agent Skill for purposeful UI motion, interaction patterns, FLIP, View Transitions, and accessible state changes. | Frontend engineering, CSS, Web Animations API, accessibility |
 
-I take pride in **all of these projects**—each has been an opportunity to learn, solve a different problem, and improve how I design software.
+## Other engineering work
+
+Alongside my public projects, I work on private and collaborative software in areas including:
+
+- **Engineering software:** concrete mix-design workflows, calculation engines, standards-based validation, and traceable technical reports.
+- **Business platforms:** internal dashboards, team workflows, APIs, authentication, and real-time collaboration.
+- **Local-first applications:** personal finance, accounting, data management, and offline-capable mobile experiences.
+- **Automation & AI:** LLM API integrations, assistant features, messaging bots, and developer-focused agent workflows.
+
+Private source code, customer information, and proprietary implementation details are intentionally kept out of this public profile.
 
 ## Technical stack
 
-**Languages & web technologies**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**TypeScript / JavaScript** are the primary languages across the projects I've worked on. Other languages and technologies evidenced in my projects include **Go, Python, Rust, Kotlin, SQL, HTML, and CSS**. Frameworks, markup, and styling tools are listed separately from programming languages where relevant.
-
-**Frameworks & tools**
-
-| Category | Technologies |
+| Area | Technologies |
 | :-- | :-- |
-| Frontend | React, Next.js, Svelte, Tailwind CSS, Vite |
-| Backend | Node.js, NestJS, Express, Go (Gin), REST APIs |
-| AI & automation | LLM/API integrations, Python bots, web automation |
-| Mobile | React Native, Expo, Android, Kotlin, AndroidX Media3 |
-| Desktop | Electron, Tauri, xterm.js |
-| Databases | PostgreSQL, SQLite, Prisma |
-| Engineering workflow | Git, Docker, Vitest, Playwright, TypeScript |
+| **Languages** | TypeScript, JavaScript, Rust, Go, Python, Kotlin, SQL |
+| **Frontend** | React, Next.js, Svelte, React Native, Tailwind CSS, Vite |
+| **Backend** | Node.js, NestJS, Fastify, Go (Gin), REST APIs, WebSockets |
+| **Desktop & mobile** | Tauri v2, Electron, Expo, Android, AndroidX Media3, xterm.js |
+| **Data & infrastructure** | SQLite, PostgreSQL, Redis, Prisma, GORM, Docker |
+| **Testing & delivery** | Vitest, Playwright, Node.js test runner, GitHub Actions, Git |
 
-## How I think about engineering
+TypeScript and JavaScript are the languages I use most across product interfaces and application code. Rust is a growing part of my work for native capabilities, data-intensive logic, and performance-sensitive components.
 
-- **Architecture first:** define clear responsibilities and boundaries between components.
-- **Practical AI:** integrate AI where it can genuinely improve a product or workflow.
-- **Reliability:** prioritize testable logic, validation, and predictable behavior.
-- **Good interfaces:** care about the experience of the person using the software.
-- **Privacy & ownership:** make thoughtful choices about local data, security, and what should remain private.
-- **Continuous learning:** explore new technical domains while refining the fundamentals.
+## Engineering principles
+
+- **Architecture with clear boundaries:** keep domain logic, infrastructure, and presentation responsibilities separate.
+- **Correctness over guesswork:** prefer explicit validation, traceable calculations, predictable state, and meaningful error handling.
+- **Privacy by design:** use local storage and offline-first approaches where they make sense; treat credentials and user data carefully.
+- **Practical AI:** integrate AI where it improves a real workflow, with clear user control and no fabricated outcomes.
+- **Usable interfaces:** value accessibility, responsive behavior, RTL support, and reduced-motion preferences.
+- **Continuous improvement:** document decisions, test important behavior, and keep learning across technical domains.
 
 ## Education & work
 
 - 🎓 **M.Sc., Civil Engineering — Structural Engineering** · University of Tehran
 - 🎓 **B.Sc., Civil Engineering** · University of Tehran
-- 💼 **Software Developer & AI Engineer** · [SmartBeton on GitHub](https://github.com/smartbeton) · [smartbeton.ir](https://smartbeton.ir)
+- 💼 **Software Developer & AI Engineer** · [SmartBeton](https://smartbeton.ir)
 
-The combination of structural engineering and software development gives me an especially strong interest in technical, calculation-intensive, and real-world problem-solving tools.
+The combination of structural engineering and software development shapes my interest in systems where software must model real-world constraints accurately and communicate its results clearly.
 
 ## GitHub activity
 
-Much of my development work happens in **private repositories**, including personal and collaborative projects. I keep source code and proprietary project details private while sharing a general overview of the technologies and problems I work with.
-
-My GitHub contribution calendar below reflects eligible public activity and, **if private contribution visibility is enabled**, anonymized contributions from private repositories.
+A significant part of my work happens in private and collaborative repositories. The public projects above are a representative selection; proprietary source code and project details remain private.
 
 ## Get in touch
 
@@ -99,5 +91,5 @@ My GitHub contribution calendar below reflects eligible public activity and, **i
 ---
 
 <div align="center">
-<sub>Building thoughtfully, learning continuously, and keeping private work private.</sub>
+<sub>Building useful systems with clarity, care, and engineering discipline.</sub>
 </div>
